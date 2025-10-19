@@ -1,0 +1,11 @@
+{
+    "app": {
+        "name": "Gestionnaire de fichiers"
+    },
+    "common": {
+        "save": "Enregistrer",
+        "cancel": "Annuler",
+        "close": "Fermer",
+        "upload": "Télécharger"
+    }
+}

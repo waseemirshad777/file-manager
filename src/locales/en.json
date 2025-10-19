@@ -1,0 +1,11 @@
+{
+    "app": {
+        "name": "File Manager"
+    },
+    "common": {
+        "save": "Save",
+        "cancel": "Cancel",
+        "close": "Close",
+        "upload": "Upload"
+    }
+}
